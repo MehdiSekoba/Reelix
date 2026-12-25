@@ -1,81 +1,47 @@
-﻿# Reelix
+# Reelix
 
-<p align="center">
-  <strong>A Compose-first video playback library for Android.</strong>
-</p>
+![Reelix Banner](art/banner.jpeg)
 
-<p align="center">
-  <a href="https://mehdisekoba.github.io/reelix/">Documentation</a>
-  Ã‚Â·
-  <a href="https://github.com/MehdiSekoba/Reelix">GitHub</a>
-  Ã‚Â·
-  <a href="https://reymit.ir/donationmehdi">Ã¢ÂÂ¤Ã¯Â¸Â Support Reelix</a>
-</p>
+**A Compose-first video playback library for Android.**
 
-## Support Reelix
+[Documentation](https://mehdisekoba.github.io/reelix/) · [GitHub](https://github.com/MehdiSekoba/Reelix) · [❤️ Support Reelix](https://reymit.ir/donationmehdi)
 
-Reelix is an independently developed project, and every improvement takes time for design, implementation, testing, and maintenance. If you find the library useful in your app or it helps you build a better video experience, please consider supporting its development.
-
-Your support helps me dedicate more time to improving Reelix, maintaining compatibility with new Android and Media3 releases, fixing issues, and building new features. Every contribution is appreciated and makes a real difference in keeping this project active and growing.
-
-**[Ã¢ÂÂ¤Ã¯Â¸Â Support Reelix on Reymit](https://reymit.ir/donationmehdi)**
-
-You can also support the project by starring the repository, reporting bugs, suggesting improvements, or contributing code.
+---
 
 ## Overview
 
-Reelix is an Android video playback library built with Jetpack Compose and Media3. It provides a reusable playback runtime for video feeds and other scrolling interfaces, with playback selection, player pooling, nested playback buckets, external-player integration, Picture-in-Picture support, and advertising integration.
+Reelix is a modern Android video playback library built with Jetpack Compose and Media3.
 
-For API details, setup guides, and usage examples, visit the [official documentation](https://mehdisekoba.github.io/reelix/).
+Designed for video feeds and scrolling interfaces, Reelix provides a reusable playback runtime that simplifies player management, automatic playback selection, and advanced video experiences.
+
+Whether you're building a short-video feed, a media-rich application, or a custom video interface, Reelix gives you the tools to manage playback with a Compose-first API.
 
 ## Features
 
-The following screenshots highlight the main capabilities of Reelix. Add your images to the `art/` directory using the filenames below.
+### Smart Autoplay
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <strong>Smart Autoplay</strong><br/>
-      <img src="art/autoplay.png" alt="Reelix visibility-based autoplay" width="100%"/>
-    </td>
-    <td align="center" width="33%">
-      <strong>Player Pooling</strong><br/>
-      <img src="art/player-pooling.png" alt="Reelix reusable Media3 player pooling" width="100%"/>
-    </td>
-    <td align="center" width="33%">
-      <strong>Nested Buckets</strong><br/>
-      <img src="art/nested-buckets.png" alt="Reelix hierarchical nested playback buckets" width="100%"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
-      <strong>Picture-in-Picture</strong><br/>
-      <img src="art/picture-in-picture.png" alt="Reelix Picture-in-Picture integration" width="100%"/>
-    </td>
-    <td align="center" width="33%">
-      <strong>Fullscreen Playback</strong><br/>
-      <img src="art/fullscreen.png" alt="Reelix fullscreen playback" width="100%"/>
-    </td>
-    <td align="center" width="33%">
-      <strong>Playback Controls</strong><br/>
-      <img src="art/controls.png" alt="Reelix playback controls and customization" width="100%"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
-      <strong>Flexible Feeds</strong><br/>
-      <img src="art/flexible-feeds.png" alt="Reelix flexible video feed layouts" width="100%"/>
-    </td>
-    <td align="center" width="33%">
-      <strong>External Player & IMA Ads</strong><br/>
-      <img src="art/integrations.png" alt="Reelix external player and Google IMA integrations" width="100%"/>
-    </td>
-    <td align="center" width="33%">
-      <strong>Playback State</strong><br/>
-      <img src="art/playback-state.png" alt="Reelix playback state management and restoration" width="100%"/>
-    </td>
-  </tr>
-</table>
+Automatically selects videos for playback based on visibility, making it easy to build seamless scrolling video feeds.
+
+![Reelix Smart Autoplay](art/autoplay.png)
+
+### Playback Architecture & Advanced Features
+
+![Reelix Playback Architecture](art/featuresa.png)
+
+![Reelix Advanced Features](art/featuresb.png)
+
+Reelix provides capabilities including:
+
+- **Visibility-based Autoplay** — Automatically selects the most suitable video to play.
+- **Player Pooling** — Reuses Media3 players to optimize resource management.
+- **Nested Playback Buckets** — Organizes playback across hierarchical scrolling containers.
+- **Picture-in-Picture (PiP)** — Supports continued playback in floating video windows.
+- **Fullscreen Playback** — Provides fullscreen video playback integration.
+- **Custom Playback Controls** — Enables flexible playback UI customization.
+- **Flexible Video Feeds** — Supports different scrolling and feed layouts.
+- **External Player Integration** — Allows integration with externally managed players.
+- **Google IMA Ads** — Supports advertising integration.
+- **Playback State Management** — Helps manage and restore playback state.
 
 ## Installation
 
@@ -136,14 +102,44 @@ dependencies {
 
 ## Documentation
 
-Full documentation, API references, and sample usage are available at:
+Explore the official documentation for setup instructions, API references, and implementation examples.
 
-**[https://mehdisekoba.github.io/reelix/](https://mehdisekoba.github.io/reelix/)**
+[Read Reelix Documentation →](https://mehdisekoba.github.io/reelix/)
+
+## Support Reelix
+
+Reelix is an independently developed open-source project. Designing, implementing, testing, and maintaining a video playback library takes time and effort.
+
+If Reelix helps you build better Android applications, please consider supporting its development.
+
+Your contribution helps with:
+
+- Maintaining compatibility with new Android and Media3 releases.
+- Improving playback performance and stability.
+- Developing new features and integrations.
+- Keeping the project actively maintained.
+
+[❤️ Support Reelix on Reymit](https://reymit.ir/donationmehdi)
+
+You can also support the project by starring the repository, reporting bugs, suggesting improvements, or contributing code.
 
 ## Contributing
 
-Bug reports, feature requests, and pull requests are welcome. Before opening an issue, please check the existing issues and provide enough information to reproduce the problem.
+Contributions are welcome! Reelix is an open-source project, and we appreciate the community's help in improving it.
+
+You can contribute by:
+
+- Reporting bugs and unexpected behavior.
+- Suggesting new features and improvements.
+- Improving documentation and code examples.
+- Submitting pull requests with bug fixes or new features.
+
+Before submitting a pull request, please open an issue to discuss significant changes.
 
 ## License
 
-See the repository's `LICENSE` file for license details.
+Reelix is licensed under the **Apache License 2.0**.
+
+You are free to use, modify, distribute, and contribute to Reelix, including in commercial projects, subject to the terms of the license.
+
+See the [LICENSE](LICENSE) file for the full license text.
