@@ -1,0 +1,40 @@
+﻿# Gradle
+.gradle/
+**/build/
+.kotlin/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Local configuration
+local.properties
+
+# Build outputs
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Signing files and secrets
+*.jks
+*.keystore
+*.p12
+*.pfx
+secrets.properties
+.env
+.env.*
+
+# Temporary tooling
+.hotswan/
+
+# Backup files
+*.backup
+
+# Sample release artifacts
+app/release/
