@@ -1,26 +1,49 @@
 # Reelix
 
-![Reelix Banner](art/banner.jpeg)
+<p align="center">
+  <img src="art/banner.jpeg" alt="Reelix — Compose-first video playback library for Android" width="100%" />
+</p>
 
-**A Compose-first video playback library for Android.**
+<p align="center">
+  <strong>A Compose-first video playback library for Android.</strong>
+</p>
 
-[Documentation](https://mehdisekoba.github.io/reelix/) · [GitHub](https://github.com/MehdiSekoba/Reelix) · [❤️ Support Reelix](https://reymit.ir/donationmehdi)
+<p align="center">
+  <a href="https://mehdisekoba.github.io/reelix/">Documentation</a> ·
+  <a href="https://central.sonatype.com/artifact/io.github.mehdisekoba/reelix">Maven Central</a> ·
+  <a href="https://reymit.ir/donationmehdi">❤️ Support Reelix</a>
+</p>
+
+<p align="center">
+  <a href="https://central.sonatype.com/artifact/io.github.mehdisekoba/reelix">
+    <img src="https://img.shields.io/maven-central/v/io.github.mehdisekoba/reelix?label=Maven%20Central" alt="Maven Central version" />
+  </a>
+  <a href="https://img.shields.io/badge/Android-minSdk%2026-brightgreen">
+    <img src="https://img.shields.io/badge/Android-minSdk%2026-brightgreen" alt="Minimum Android SDK 26" />
+  </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="Apache License 2.0" />
+  </a>
+  <a href="https://github.com/MehdiSekoba/Reelix/stargazers">
+    <img src="https://img.shields.io/github/stars/MehdiSekoba/Reelix?style=social" alt="GitHub stars" />
+  </a>
+</p>
 
 ---
 
 ## Overview
 
-Reelix is a modern Android video playback library built with Jetpack Compose and Media3.
+Reelix is a modern Android video playback library built with **Jetpack Compose** and **AndroidX Media3**.
 
 Designed for video feeds and scrolling interfaces, Reelix provides a reusable playback runtime that simplifies player management, automatic playback selection, and advanced video experiences.
 
-Whether you're building a short-video feed, a media-rich application, or a custom video interface, Reelix gives you the tools to manage playback with a Compose-first API.
+Whether you're building a short-video feed, a media-rich application, or a custom video interface, Reelix gives you the tools to manage playback through a Compose-first API.
 
 ## Features
 
 ### Smart Autoplay
 
-Automatically selects videos for playback based on visibility, making it easy to build seamless scrolling video feeds.
+Automatically selects videos for playback based on visibility, making it easier to build seamless scrolling video feeds.
 
 ![Reelix Smart Autoplay](art/autoplay.png)
 
@@ -30,22 +53,31 @@ Automatically selects videos for playback based on visibility, making it easy to
 
 ![Reelix Advanced Features](art/featuresb.png)
 
-Reelix provides capabilities including:
+Reelix includes:
 
-- **Visibility-based Autoplay** — Automatically selects the most suitable video to play.
-- **Player Pooling** — Reuses Media3 players to optimize resource management.
+- **Visibility-based Autoplay** — Automatically selects the most suitable video for playback.
+- **Player Pooling** — Reuses Media3 players to optimize player lifecycle and resource management.
 - **Nested Playback Buckets** — Organizes playback across hierarchical scrolling containers.
 - **Picture-in-Picture (PiP)** — Supports continued playback in floating video windows.
-- **Fullscreen Playback** — Provides fullscreen video playback integration.
-- **Custom Playback Controls** — Enables flexible playback UI customization.
+- **Fullscreen Playback** — Integrates fullscreen video playback into your app.
+- **Custom Playback Controls** — Lets you build and customize playback UI.
 - **Flexible Video Feeds** — Supports different scrolling and feed layouts.
-- **External Player Integration** — Allows integration with externally managed players.
-- **Google IMA Ads** — Supports advertising integration.
-- **Playback State Management** — Helps manage and restore playback state.
+- **External Player Integration** — Supports integration with externally managed players.
+- **Google IMA Ads** — Provides integration with Google Interactive Media Ads.
+- **Playback State Management** — Supports managing and restoring playback state.
+
+## Requirements
+
+- **Android:** Minimum SDK 26 (Android 8.0).
+- **UI:** Jetpack Compose.
+- **Playback:** AndroidX Media3.
+- **Java compatibility:** Java 17.
+
+Reelix is built for Compose-based Android applications. Make sure your project is configured for Jetpack Compose and uses a compatible Android Gradle Plugin and Kotlin toolchain.
 
 ## Installation
 
-Reelix is available from **Maven Central**.
+Reelix is published on **Maven Central**.
 
 ### 1. Add Maven Central
 
@@ -102,9 +134,9 @@ dependencies {
 
 ## Documentation
 
-Explore the official documentation for setup instructions, API references, and implementation examples.
+The documentation includes setup instructions, API references, and implementation examples.
 
-[Read Reelix Documentation →](https://mehdisekoba.github.io/reelix/)
+**[Explore Reelix Documentation →](https://mehdisekoba.github.io/reelix/)**
 
 ## Support Reelix
 
@@ -119,27 +151,25 @@ Your contribution helps with:
 - Developing new features and integrations.
 - Keeping the project actively maintained.
 
-[❤️ Support Reelix on Reymit](https://reymit.ir/donationmehdi)
+**[❤️ Support Reelix on Reymit](https://reymit.ir/donationmehdi)**
 
 You can also support the project by starring the repository, reporting bugs, suggesting improvements, or contributing code.
 
 ## Contributing
 
-Contributions are welcome! Reelix is an open-source project, and we appreciate the community's help in improving it.
-
-You can contribute by:
+Contributions are welcome! You can help improve Reelix by:
 
 - Reporting bugs and unexpected behavior.
 - Suggesting new features and improvements.
 - Improving documentation and code examples.
 - Submitting pull requests with bug fixes or new features.
 
-Before submitting a pull request, please open an issue to discuss significant changes.
+For significant changes, please open an issue first to discuss the proposed approach.
 
 ## License
 
 Reelix is licensed under the **Apache License 2.0**.
 
-You are free to use, modify, distribute, and contribute to Reelix, including in commercial projects, subject to the terms of the license.
+You are free to use, modify, and distribute Reelix, including in commercial projects, subject to the terms of the license.
 
 See the [LICENSE](LICENSE) file for the full license text.
